@@ -27,6 +27,6 @@ When growing, the size in which the creature visually grows follows the followin
 * "bounding_box_height" is a positive float that is the base width of the bounding box at its smallest growth stage.
 * "bounding_box_width" is a positive float that is the base height of the bounding box at its smallest growth stage.
 * "color" is the colour that the "gene" will be when looking at the Gene Modification Table. It may be a hexadecimal starting with 0x. However, this may cause an error if using any IDE if making a mod, and as such should be in decimal format. Since decimal colour pickers are rare, [this conversion tool may be used](https://www.rapidtables.com/convert/number/decimal-to-hex.html). 
-* "model" is a resource location that identifies the model to be used. As of 1.4.0, there are 20 models built-in. More may be added via a mod. 
+* "model" is a resource location that identifies the model to be used. As of 1.4.0, there are 20 models built-in. [More may be added via a mod.](https://github.com/willatendo/Fossils-And-Archaeology-Legacy/wiki/Model-Identifiers)
 * "name" is a component that will appear whenever the Coat Type is referenced in-game.
 * "texture" is a resource location for the adult texture if there is a baby texture, or else the texture.
