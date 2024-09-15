@@ -15,6 +15,7 @@ Adding a new coat type involves creating a `data/<namespace>/fossilslegacy/coat_
 * "color": positive integer
 * "model": resource location
 * "name": component
+* "pattern": component
 * "texture": resource location
 
 # Values:
@@ -29,4 +30,5 @@ When growing, the size in which the creature visually grows follows the followin
 * "color" is the colour that the "gene" will be when looking at the Gene Modification Table. It may be a hexadecimal starting with 0x. However, this may cause an error if using any IDE if making a mod, and as such should be in decimal format. Since decimal colour pickers are rare, [this conversion tool may be used](https://www.rapidtables.com/convert/number/decimal-to-hex.html). 
 * "model" is a resource location that identifies the model to be used. As of 1.4.0, there are 20 models built-in. [More may be added via a mod.](https://github.com/willatendo/Fossils-And-Archaeology-Legacy/wiki/Model-Identifiers)
 * "name" is a component that will appear whenever the Coat Type is referenced in-game.
+* "pattern" is a component that will show in the Gene Modification Table when hovering over the "gene."
 * "texture" is a resource location for the adult texture if there is a baby texture, or else the texture.
