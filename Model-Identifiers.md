@@ -2,7 +2,7 @@
 Model Identifiers are used by [Coat Types](https://github.com/willatendo/Fossils-And-Archaeology-Legacy/wiki/Making-Coat-Types) when making a new cosmetic. They allow for the simultaneous use of legacy models made by the original team, as well as the modern models made to be easier to use and look more inline with modern Minecraft standards.
 
 # Built-In Models:
-As of 1.4.0, there are 24 built-in models in the mod by default. Models can be added via mods, however there is currently no way to add them via data-packs. They are the following list.
+As of 1.4.0, there are 24 built-in models in the mod by default. Models can be added via mods or through data-pack. They are the following list.
 * Brachiosaurus ("brachiosaurus")
 * Legacy Brachiosaurus ("legacy_brachiosaurus")
 * Carnotaurus ("carnotaurus")
