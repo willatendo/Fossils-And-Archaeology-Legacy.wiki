@@ -5,7 +5,7 @@ The Fossils and Archaeology: Legacy mod is a mod for Minecraft that adds many ne
 The mod is currently for 1.21.1 and is supported on Fabric and Neoforge for both the client and server.
 
 # Explore
-1. Mobs
+1. [Mobs](https://github.com/willatendo/Fossils-And-Archaeology-Legacy/wiki/Mobs)
 2. [Blocks](https://github.com/willatendo/Fossils-And-Archaeology-Legacy/wiki/Blocks)
 3. [Items](https://github.com/willatendo/Fossils-And-Archaeology-Legacy/wiki/Items)
 4. Structures
