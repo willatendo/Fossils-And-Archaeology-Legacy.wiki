@@ -7,7 +7,7 @@ The mod is currently for 1.21.1 and is supported on Fabric and Neoforge for both
 # Explore
 1. Mobs
 2. Blocks
-3. Items
+3. [Items](https://github.com/willatendo/Fossils-And-Archaeology-Legacy/wiki/Items)
 4. Structures
 5. History
 6. Tutorials
